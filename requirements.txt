@@ -1,0 +1,10 @@
+gradio>=4.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+python-dotenv>=1.0.0
+numpy>=1.22.0
+scipy>=1.8.0
+openai-whisper>=20231117
+gTTS>=2.3.0
+httpx>=0.24.0
+soundfile>=0.12.0
